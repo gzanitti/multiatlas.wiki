@@ -1,0 +1,6 @@
+![](https://github.com/gzanitti/multiatlas/raw/master/fig1.png)
+![](https://github.com/gzanitti/multiatlas/raw/master/fig2.png)
+![](https://github.com/gzanitti/multiatlas/raw/master/fig3.png)
+![](https://github.com/gzanitti/multiatlas/raw/master/fig4.png)
+![](https://github.com/gzanitti/multiatlas/raw/master/fig5.png)
+![](https://github.com/gzanitti/multiatlas/raw/master/fig6.png)
